@@ -16,6 +16,10 @@ export const metadata: Metadata = {
   title: "Martin Angel Ceballos | Software Engineer & Part-Time Weeb",
   description:
     "Portfolio of Martin Angel Ceballos — Software Engineer, hackathon winner, AI builder, and certified anime enthusiast. SJSU Class of 2026.",
+  icons: {
+    icon: "/martin.jpeg",
+    apple: "/martin.jpeg",
+  },
   openGraph: {
     title: "Martin Angel Ceballos | Software Engineer",
     description: "Software Engineer. Hackathon Winner. Anime Connoisseur.",
